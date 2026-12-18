@@ -61,6 +61,7 @@ A curated list of awesome algorithmic trading tutorials, projects and communitie
 
 
 ## Projects
+- [global-btc-nodes - Bitcoin node and BTC-USD market data pipeline for reproducible backtests](https://github.com/virtualtradrs/global-btc-nodes)
 
 ## Articles
 
