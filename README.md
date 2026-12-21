@@ -62,6 +62,9 @@ A curated list of awesome algorithmic trading tutorials, projects and communitie
 
 ## Projects
 
+- [AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata) - Free hosted remote MCP server (12 tools, no API key) for Korean equities: KOSPI/KOSDAQ/KONEX confirmed closes, DART disclosures and earnings for algorithmic trading research.
+
+
 ## Articles
 
 - [10 Things to Know About Every Cash Flow Statement](https://investinganswers.com/education/financial-statement-analysis/10-things-know-about-every-cash-flow-statement-1023)
