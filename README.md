@@ -62,6 +62,10 @@ A curated list of awesome algorithmic trading tutorials, projects and communitie
 
 ## Projects
 
+- [kalshi-polymarket-bot-starter](https://github.com/joemarsh1305150/kalshi-polymarket-bot-starter) - Zero-dependency Python starter for Kalshi & Polymarket: live L1/L2 orderbook recorder, SHA-256 frozen-feed sentinel, fee-aware paper-trading bot & replay engine, and AI coding guardrails.
+
+- [trading-bot-bug-bench](https://github.com/joemarsh1305150/trading-bot-bug-bench) - 5 silent trading-bot bugs that pass standard unit tests (look-ahead unit mismatch, empty-suite pass, duplicate fill, stale candle, multi-agent overwrite) with forced-failure verification tests.
+
 ## Articles
 
 - [10 Things to Know About Every Cash Flow Statement](https://investinganswers.com/education/financial-statement-analysis/10-things-know-about-every-cash-flow-statement-1023)
